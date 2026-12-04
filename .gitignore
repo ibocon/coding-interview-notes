@@ -130,3 +130,6 @@ dmypy.json
 
 # Pycharm
 .idea/
+
+# Garden.Harness checkout 링크 경로 (서브모듈/gitlink 아님)
+/lib/Garden.Harness
